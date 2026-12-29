@@ -1,0 +1,1 @@
+# WorldQuant_Task6
