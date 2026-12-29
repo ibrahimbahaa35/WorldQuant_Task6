@@ -1,7 +1,3 @@
-from pathlib import Path
-
-readme = r"""# Unsupervised Learning: Exploring Financial Segments
-
 ## Project Overview
 
 This project explores household financial characteristics in the **2019 Survey of Consumer Finances (SCF)** using **unsupervised learning**. It focuses on households that are concerned about their ability to obtain credit (`TURNFEAR == 1`), applies **K-Means clustering** to identify groups with similar financial profiles, and presents interactive visualizations through a **Dash** dashboard.
